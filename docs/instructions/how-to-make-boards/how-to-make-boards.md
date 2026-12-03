@@ -137,11 +137,11 @@ Connect a switch to the GBG-PCB and turn it on.
 
 The power supply should indicate that it is providing less than 0.2 amps.
 
-The green 3V led should light up.
+The green 3V LED should light up.
 
-The 5v pin should supply 5 volts.
+The 5V pin of the GBG-PCB should supply 5 volts.
 
-The 3v pin should supply 3 volts.
+The 3V pin of the GBG-PCB should supply 3 volts.
 
 Connect the GBG-PCB to a computer and upload the GBG_gbg_program software.
 
@@ -149,11 +149,15 @@ The programmer website should indicate a measured battery voltage of approximate
 
 Connect a joystick, and motors (even small motors can help you test).
 
+Increase the current limit of the power supply to 5 amps.
+
 Calibrate the joystick, then press "turn on motors."
 
 Test that both motors work both forwards and backwards.
 
 Test that the programmer website displays current measurements for both motors.
+
+Unplug the GBG-PCB from the computer and check that the green LED stays lit and the joystick still controls the motors when the GBG-PCB is only powered by the power supply.
 
 For instructions on uploading code to the car and instructions for using the board see [this page](https://gobabygocarswithjoysticks.github.io/gbg-pcb/instructions/instructions#flash-the-firmware-to-the-pico).
 

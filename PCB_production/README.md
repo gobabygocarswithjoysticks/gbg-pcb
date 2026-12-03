@@ -19,6 +19,8 @@
 
 Here is the V2.4 BOM.csv uploaded to a [Digikey list](https://www.digikey.com/en/mylists/list/FJC4W8KIII)
 
+Here is the V2.4 BOM without the SMD components in a [Digikey list](https://www.digikey.com/en/mylists/list/ZLR21G2B1T)
+
 ## [joystick to 4 wire cable connector PCB](https://github.com/gobabygocarswithjoysticks/gbg-pcb/tree/main/joystickpcb)
 This keeps you from needing to solder the joystick wires to a 4 wire cable.
 
