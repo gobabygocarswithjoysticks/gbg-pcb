@@ -15963,6 +15963,50 @@
 				)
 			)
 		)
+		(property "Mfr" ""
+			(at 30.48 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" ""
+			(at 30.48 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 30.48 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier PN" ""
+			(at 30.48 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "64a63597-571f-48ef-8ce5-007d2e49df4b")
 		)
@@ -17127,7 +17171,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "1287e483-1e21-4179-a555-292c2a26dd87")
 		(property "Reference" "B4"
@@ -19032,7 +19076,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "31661b09-7d0c-4fa4-9a23-ce7595a7c86e")
 		(property "Reference" "D6"
 			(at 48.26 182.88 90)
@@ -21258,7 +21302,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "41c8dd2c-f608-4450-9a8e-d0b45475b7fa")
 		(property "Reference" "C4"
@@ -21427,6 +21471,50 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
+			(at 93.98 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" ""
+			(at 93.98 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" ""
+			(at 93.98 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 93.98 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier PN" ""
 			(at 93.98 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -23196,7 +23284,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4fad4d60-26d5-44c4-b45f-e60b220e074e")
 		(property "Reference" "B1"
@@ -25268,7 +25356,7 @@
 				)
 			)
 		)
-		(property "Value" "rpi pico 1 W"
+		(property "Value" "rpi pico 1"
 			(at 142.24 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25290,7 +25378,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/raspberry-pi/SC0918/16608263"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/raspberry-pi/SC0915/13624793"
 			(at 142.24 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -25334,7 +25422,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SC0918"
+		(property "Manufacturer_Part_Number" "SC0915"
 			(at 142.24 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -25345,7 +25433,7 @@
 				)
 			)
 		)
-		(property "digikey_part_number" "2648-SC0918CT-ND"
+		(property "digikey_part_number" "2648-SC0915CT-ND"
 			(at 142.24 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26573,6 +26661,50 @@
 				)
 			)
 		)
+		(property "Mfr" ""
+			(at 63.5 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" ""
+			(at 63.5 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 63.5 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier PN" ""
+			(at 63.5 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8383db83-9919-42e4-895b-5d5fbd5ddab6")
 		)
@@ -26751,7 +26883,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "764ed533-2e84-415c-b82f-cc870f46e92e")
 		(property "Reference" "R15"
 			(at 91.4399 177.8 90)
@@ -27074,7 +27206,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "76e720c1-1fc0-494e-83f9-c05dd3128f0a")
 		(property "Reference" "J2"
@@ -29217,7 +29349,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "91c7d40f-35e4-46ff-a861-f276f2ff9254")
 		(property "Reference" "R13"
 			(at 29.21 151.1299 0)
@@ -29385,6 +29517,50 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
+			(at 31.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" ""
+			(at 31.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" ""
+			(at 31.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 31.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier PN" ""
 			(at 31.75 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -30623,7 +30799,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "a58accc0-bb22-4054-b4b2-95d3570417fc")
 		(property "Reference" "U4"
@@ -32301,7 +32477,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b865aa37-744a-4bb3-804e-b57b0dfbe7ff")
 		(property "Reference" "B3"
@@ -34449,7 +34625,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "cfa4e4f7-bcc4-4b25-92d0-1328bfc356a6")
 		(property "Reference" "R16"
 			(at 91.4399 185.42 90)
@@ -37540,7 +37716,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e43667b2-fb64-4012-bbb2-43a5f573bcc8")
 		(property "Reference" "R14"
 			(at 27.432 158.496 0)
@@ -37716,6 +37892,50 @@
 				)
 			)
 		)
+		(property "Mfr" ""
+			(at 31.75 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" ""
+			(at 31.75 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 31.75 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier PN" ""
+			(at 31.75 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f51cab8b-74f4-4cb9-9c80-c5f91e00204a")
 		)
@@ -37740,7 +37960,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e51caf9e-91ee-4fd2-8dfd-9a6791749416")
 		(property "Reference" "B2"
