@@ -58,7 +58,7 @@ Make a line of solder paste across the top of the solder stencil. Close the sold
 
 Squeegee the solder paste across the stencil
 
-Lift the stencil up and inspect the pads of the PCB. There should be solder paste on each pad. Some bridging of pads is ok (especially on the rpi pico (P1) since when it melts it will separate). 
+Lift the stencil up and inspect the pads of the PCB. There should be solder paste on each pad.
 Pay special attention to the paste for R10, U4, U1, and U2. If the solder paste doesn't look perfect it's much easier to wipe the board and retry at this stage than try and fix shorts on an assembled board.
 Use a paper towel and isopropyl alcohol to clean the PCB if you need to retry.
 
